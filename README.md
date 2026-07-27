@@ -3,7 +3,7 @@
 Full-stack Developer — NestJS · React · Flutter · PostgreSQL
 Ankara, Türkiye
 
-Bitirme projem dahil, uçtan uca (backend + web + mobil) çalışan sistemler
+Uçtan uca (backend + web + mobil) çalışan sistemler
 geliştiriyorum. Aşağıda en son ve en kapsamlı çalışmam yer alıyor.
 
 ## Öne Çıkan Proje
