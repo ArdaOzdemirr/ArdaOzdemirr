@@ -32,4 +32,5 @@ belge arşivi, KVKK loglama) tek platformda toplayan full-stack sistem.
 
 ## İletişim
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmetardaozdemir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmetardaozdeemiir)
+
