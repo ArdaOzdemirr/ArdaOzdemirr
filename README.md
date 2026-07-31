@@ -1,10 +1,10 @@
-# Ahmet Arda Özdemir
-
-Full-stack Developer — NestJS · React · Flutter · PostgreSQL
-Ankara, Türkiye
-
-Uçtan uca (backend + web + mobil) çalışan sistemler
-geliştiriyorum. Aşağıda en son ve en kapsamlı çalışmam yer alıyor.
++# Ahmet Arda Özdemir
++
++Bilgisayar Mühendisliği (4. Sınıf) — NestJS · React · Flutter · PostgreSQL
++Ankara, Türkiye
++
++Okul dışında uçtan uca (backend + web + mobil) çalışan sistemler geliştirmeye
++çalışıyorum. Aşağıda en son ve en kapsamlı çalışmam yer alıyor.
 
 ## Öne Çıkan Proje
 
