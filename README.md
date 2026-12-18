@@ -7,7 +7,7 @@ Okul dışında uçtan uca (backend + web + mobil) çalışan sistemler gelişti
 
 ## Öne Çıkan Projeler
 
-### RotApp — Sürüş takibi ve sürücü topluluğu
+### [RotApp — Sürüş takibi ve sürücü topluluğu](https://github.com/ArdaOzdemirr/RotApp)
 
 Sürüşleri kaydeden, telematik verisinden ani fren, hızlanma ve viraj olaylarını
 analiz eden ve sürüşleri 3D küre üzerinde paylaştıran mobil uygulama.
@@ -18,7 +18,7 @@ Google Play'de kapalı test aşamasında.
 - **Sosyal**: topluluklar, etkinlikler, gönderiler, mesajlaşma
 - **Diğer**: hız kamerası ve EDS koridoru verisi, araç kayıtları, Firebase ile giriş ve bildirim
 
-### Yoldayım — Android Auto uygulaması
+### [Yoldayım — Android Auto uygulaması](https://github.com/ArdaOzdemirr/yoldayim)
 
 Canlı TV, radyo, web ve telefondaki uygulamaları araç ekranına getiren Kotlin
 uygulaması. Yalnızca park halinde ve yolcu kullanımı içindir.
@@ -28,7 +28,7 @@ uygulaması. Yalnızca park halinde ve yolcu kullanımı içindir.
 - **Medya ve harita**: Media3 ile HLS yayını, mini harita, hız limiti ve rota (OpenStreetMap)
 - **Lisanslama**: cihaza bağlı, ECDSA P-256 imzalı lisans kodu
 
-### İKYS — İnsan Kaynakları Yönetim Sistemi
+### [İKYS — İnsan Kaynakları Yönetim Sistemi](https://github.com/ArdaOzdemirr/ikys)
 
 Personel, izin, bordro, masraf, QR ile devam takibi, belge arşivi ve KVKK
 loglamayı tek platformda toplayan full-stack sistem.
@@ -38,7 +38,7 @@ loglamayı tek platformda toplayan full-stack sistem.
 - **Mobil**: Flutter — QR + konum doğrulamalı mesai
 - **Altyapı**: Railway üzerinde CI/CD, otomatik yedekleme
 
-<sub>Bu üç projenin kaynak kodu özeldir.</sub>
+<sub>Bu üç projenin kaynak kodu özeldir; bağlantılar yalnızca bana açılır.</sub>
 
 ## Açık Kaynak Çalışmalar
 
